@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "spine": {
+      "command": ".venv/Scripts/python.exe",
+      "args": ["-m", "spine_mcp.server"],
+      "env": {
+        "SPINE_EXE": "C:/Program Files/Spine/Spine.com",
+        "SPINE_VERSION": "4.3.26",
+        "SPINE_LIVE_VIEW": "on"
+      }
+    }
+  }
+}

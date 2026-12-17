@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spine-mcp"
+version = "0.1.0"
+description = "MCP server that turns layered PSD art into rigged, skinned and animated Spine projects"
+requires-python = ">=3.13"
+dependencies = [
+  "mcp==2.3.0",
+  "psd-tools[composite]==1.28.0",
+  "opencv-python-headless==5.1.0.95",
+  "numpy==2.5.5",
+  "scipy==1.18.1",
+  "pillow==13.0.0",
+]
+
+[project.scripts]
+spine-mcp = "spine_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+spine_mcp = ["*.json"]
