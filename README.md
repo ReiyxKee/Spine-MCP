@@ -61,3 +61,8 @@ Start Claude Code in this folder and approve the `spine` server. Its settings ar
 - If a person has unsaved work in the Spine window, nothing is opened over it. They must save it first.
 - A skin part that does not fit the base mesh gets its own mesh. If an artist animated that mesh point by point, the part is cut instead and reported.
 - Files saved by 4.3 cannot be opened in the 4.2 editor. `export_unity` can still write 4.2 data for the game.
+
+## License
+
+MIT, see `LICENSE`. This project is not affiliated with Esoteric Software. It contains no part of Spine: you need your own
+licensed copy of Spine Professional.
